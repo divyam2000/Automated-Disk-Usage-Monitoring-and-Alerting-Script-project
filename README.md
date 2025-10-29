@@ -43,10 +43,6 @@ Example: check every hour
 
 0 * * * * /path/to/disk_monitor.sh
 
-💬 6. Self-Documentation
-
-Clean, readable code with inline comments.
-
 README file explaining setup, configuration, and examples.
 
 # Skills Demonstrated
