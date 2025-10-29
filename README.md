@@ -43,8 +43,6 @@ Example: check every hour
 
 0 * * * * /path/to/disk_monitor.sh
 
-README file explaining setup, configuration, and examples.
-
 # Skills Demonstrated
 
 ✅ Linux system administration
